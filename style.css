@@ -1,0 +1,483 @@
+/* =====================
+   Variables / Theme
+===================== */
+:root {
+  --primary: #a64c82;
+  --primary-dark: #8c3b6b;
+  --secondary: #fce4ec;
+  --accent: #d63384;
+  --text: #5a3a50;
+  --bg: #fffafc;
+  --white: #fff;
+  --shadow-light: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-medium: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* =====================
+   Global Reset
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* =====================
+   Header
+===================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--secondary);
+  padding: 10px 25px;
+  border-bottom: 1px solid #f8c9d6;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-title img {
+  height: 60px;
+}
+
+.logo-title h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.8rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: var(--primary);
+}
+
+/* Mobile menu */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: var(--white);
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    border: 1px solid #f2d6df;
+    padding: 15px;
+    border-radius: 12px;
+    z-index: 999;
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+/* =====================
+   Hero Section
+===================== */
+.hero {
+  position: relative;
+  height: 80vh;
+  background: url('https://i.pinimg.com/1200x/88/3a/4f/883a4fd9bc2fa4241865c2dec86ba1ff.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.hero .btn {
+  background: var(--primary);
+  color: var(--white);
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.hero .btn:hover {
+  background: var(--primary-dark);
+}
+
+/* =====================
+   Grids / Cards
+===================== */
+.products-grid,
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 30px 20px;
+}
+
+.card,
+.gallery-item,
+.review-card,
+.content-box,
+.form-section,
+.book-page,
+.contact-info,
+.review-box {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow-light);
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover,
+.gallery-item:hover,
+.review-card:hover,
+.content-box:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-medium);
+}
+
+.card img,
+.gallery-item img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3,
+.gallery-item h3 {
+  margin-top: 10px;
+  color: var(--primary);
+}
+
+.card p,
+.gallery-item p {
+  margin-top: 8px;
+  color: var(--text);
+}
+
+/* =====================
+   Review Section
+===================== */
+.review-card {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  font-style: italic;
+}
+
+.review-card .stars {
+  color: #f4c150;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.review-card span {
+  font-weight: 500;
+  color: var(--primary);
+  display: block;
+  margin-top: 5px;
+}
+
+/* =====================
+   Forms
+===================== */
+.form-section,
+.book-page,
+.review-box,
+.contact-info {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: var(--shadow-light);
+  background: #fff0f6;
+}
+
+.form-section h2,
+.book-page h2,
+.review-box h3,
+.contact-info h2 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: var(--text);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 6px rgba(166,76,130,0.3);
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: block;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 14px;
+  background-color: var(--accent);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-small {
+  padding: 5px 12px;
+  font-size: 18px;
+  border-radius: 10px;
+}
+
+/* =====================
+   FAQ
+===================== */
+.faq-section {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background: var(--bg);
+  border-radius: 15px;
+  box-shadow: var(--shadow-light);
+}
+
+.faq-section h2 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.faq-list .faq-item {
+  margin-bottom: 15px;
+  padding: 15px 20px;
+  border-left: 4px solid var(--primary);
+  background: var(--white);
+  border-radius: 8px;
+}
+
+.faq-item h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.faq-item p {
+  margin: 0;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+/* Ask Question Form */
+#ask-question-btn {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 25px;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#ask-question-btn:hover {
+  background-color: var(--primary-dark);
+}
+
+#ask-question-form {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #f2d6df;
+  background: #fff0f6;
+}
+
+#ask-question-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+#ask-question-form input,
+#ask-question-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#ask-question-form button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-right: 10px;
+}
+
+#ask-question-form button:hover {
+  background: var(--primary-dark);
+}
+
+.hidden {
+  display: none;
+}
+
+/* =====================
+   Footer
+===================== */
+footer {
+  background: var(--primary);
+  color: var(--white);
+  padding: 30px 20px;
+  text-align: center;
+}
+
+footer a {
+  color: var(--white);
+  margin: 0 5px;
+  display: inline-block;
+}
+
+footer .social-icons img {
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+footer .social-icons img:hover {
+  transform: scale(1.1);
+}
+
+.footer-bottom {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+/* =====================
+   Responsive Adjustments
+===================== */
+@media (max-width: 768px) {
+  .content-box,
+  .form-section,
+  .book-page,
+  .contact-info,
+  .review-box,
+  .faq-section {
+    margin: 20px 15px;
+    padding: 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .faq-section h2,
+  .form-section h2,
+  .book-page h2,
+  .contact-info h2 {
+    font-size: 1.6rem;
+  }
+}

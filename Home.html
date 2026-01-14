@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- FIX 1: Added lang attribute for accessibility & SEO -->
+<head>
+  <meta charset="UTF-8">
+
+  <!-- FIX 2: Mobile responsiveness -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FIX 3: Optimized SEO title -->
+  <title>ORELLA Nail Studio | Luxury Manicure, Pedicure & Nail Extensions</title>
+
+  <!-- FIX 4: Added meta description (SEO issue from Lighthouse) -->
+  <meta name="description" content="ORELLA Nail Studio offers luxury nail extensions, press-ons, manicures, and pedicures. Book your appointment today for premium nail care.">
+
+  <!-- Styles & Scripts -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-title">
+    <!-- FIX 5: Descriptive alt text -->
+    <a href="Home.html">
+      <img src="logo.png" alt="ORELLA Nail Studio Logo" width="120" height="120">
+    </a>
+
+    <!-- FIX 6: Only ONE H1 on the page -->
+    <h1>ORELLA Nail Studio</h1>
+  </div>
+
+  <!-- FIX 7: Semantic navigation -->
+  <nav id="navbar" aria-label="Main navigation">
+    <ul>
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="Product.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="booking.html">Book</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <!-- FIX 8: Changed second H1 to H2 (heading order fix) -->
+        <h2>Welcome to <span class="highlight">ORELLA</span></h2>
+        <p>Your luxury destination for press-ons, nail extensions, manicures & pedicures.</p>
+        <a href="booking.html" class="btn">Book Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="gallery">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="gallery-grid">
+
+      <!-- FIX 9: Lazy loading images + improved alt text -->
+      <div class="gallery-item">
+        <img src="gothic4.jpg" alt="Professional nail extension service" loading="lazy" width="300" height="300">
+        <p>Extensions</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="pressons1.jpg" alt="Custom press-on nails" loading="lazy" width="300" height="300">
+        <p>Press-ons</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="Mani1.jpg" alt="Luxury manicure service" loading="lazy" width="300" height="300">
+        <p>Manicure</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="padi2.jpg" alt="Relaxing pedicure treatment" loading="lazy" width="300" height="300">
+        <p>Pedicure</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section class="reviews-home">
+    <h2>What Our Customers Say</h2>
+
+    <article class="review-card">
+      <p>“Absolutely love these services! My nails have never looked better.”</p>
+      <div class="stars" aria-label="5 star rating">★★★★★</div>
+      <span>– Priya S.</span>
+    </article>
+
+    <article class="review-card">
+      <p>“Perfect place for relaxing manicures and pedicures. Highly recommend!”</p>
+      <div class="stars" aria-label="5 star rating">★★★★★</div>
+      <span>– Ananya R.</span>
+    </article>
+
+    <button id="toggle-review" class="btn">Add Your Review</button>
+  </section>
+
+  <!-- REVIEW FORM -->
+  <section id="review-form" class="review-form">
+    <div class="review-box">
+      <h3>Share Your Review</h3>
+
+      <!-- FIX 10: Improved form accessibility -->
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="rating">Rating</label>
+        <select id="rating" name="rating" required>
+          <option value="">Select Rating</option>
+          <option value="5">★★★★★ (5)</option>
+          <option value="4">★★★★☆ (4)</option>
+          <option value="3">★★★☆☆ (3)</option>
+          <option value="2">★★☆☆☆ (2)</option>
+          <option value="1">★☆☆☆☆ (1)</option>
+        </select>
+
+        <label for="review">Your Review</label>
+        <textarea id="review" name="review" rows="4" required></textarea>
+
+        <button type="submit" class="btn">Submit Review</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <section class="footer-contact">
+    <h4>Contact Us</h4>
+    <p>Email: info@nailbliss.com</p>
+    <p>Phone: +91 98765 43210</p>
+
+    <!-- FIX 11: Descriptive social media alt text -->
+    <div class="social-icons">
+      <a href="https://www.instagram.com/">
+        <img src="https://i.pinimg.com/1200x/00/8c/ea/008cea44dbe3c22991783b2530bb99f4.jpg" alt="ORELLA Instagram" loading="lazy">
+      </a>
+      <a href="https://www.facebook.com/">
+        <img src="https://i.pinimg.com/736x/df/4b/71/df4b719d3f94148fad5c29db04e0a63c.jpg" alt="ORELLA Facebook" loading="lazy">
+      </a>
+      <a href="https://twitter.com/">
+        <img src="https://i.pinimg.com/736x/b5/66/fa/b566fa1473df5b662b54babb764a46f2.jpg" alt="ORELLA Twitter" loading="lazy">
+      </a>
+      <a href="https://www.pinterest.com/">
+        <img src="https://i.pinimg.com/736x/71/72/53/717253e4de6621b80555d907c02a7397.jpg" alt="ORELLA Pinterest" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <p class="footer-bottom">&copy; 2025 ORELLA Nail Studio | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
+

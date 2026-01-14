@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- FIX 1: Language attribute -->
+<head>
+  <meta charset="UTF-8">
+
+  <!-- FIX 2: Mobile responsiveness -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FIX 3: SEO-optimized title -->
+  <title>Book an Appointment | ORELLA Nail Studio</title>
+
+  <!-- FIX 4: Meta description added -->
+  <meta name="description" content="Book your nail appointment at ORELLA Nail Studio for manicures, pedicures, nail extensions, and press-ons. Easy online booking available.">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-title">
+    <!-- FIX 5: Improved alt text + image size -->
+    <a href="Home.html">
+      <img src="logo.png" alt="ORELLA Nail Studio Logo" width="120" height="120">
+    </a>
+
+    <!-- FIX 6: Single H1 per page -->
+    <h1>Book an Appointment</h1>
+  </div>
+
+  <!-- FIX 7: Accessible navigation -->
+  <nav id="navbar" aria-label="Main navigation">
+    <ul>
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="booking.html" class="active">Book</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+
+  <section class="form-section">
+    <h2>Schedule Your Nail Appointment</h2>
+    <p class="form-intro">
+      Fill out the form below and our team will confirm your nail appointment shortly.
+    </p>
+
+    <!-- FIX 8: Improved form accessibility & validation -->
+    <form id="bookingForm" onsubmit="return validateBooking()" novalidate>
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        <span id="nameError" class="error" aria-live="polite"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <span id="emailError" class="error" aria-live="polite"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" name="date" required>
+        <span id="dateError" class="error" aria-live="polite"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="service">Select Service</label>
+        <select id="service" name="service" required>
+          <option value="">--Choose Service--</option>
+          <option value="pressons">Press-ons</option>
+          <option value="extensions">Extensions</option>
+          <option value="manicure">Manicure</option>
+          <option value="pedicure">Pedicure</option>
+        </select>
+        <span id="serviceError" class="error" aria-live="polite"></span>
+      </div>
+
+      <button type="submit" class="btn">Book Now</button>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <section class="footer-contact">
+    <h4>Contact Us</h4>
+    <p>Email: info@orellanailstudio.com</p>
+    <p>Phone: +91 98765 43210</p>
+
+    <!-- FIX 9: Descriptive alt text + lazy loading -->
+    <div class="social-icons">
+      <a href="https://www.instagram.com/">
+        <img src="https://i.pinimg.com/1200x/00/8c/ea/008cea44dbe3c22991783b2530bb99f4.jpg" alt="ORELLA Instagram" loading="lazy">
+      </a>
+      <a href="https://www.facebook.com/">
+        <img src="https://i.pinimg.com/736x/df/4b/71/df4b719d3f94148fad5c29db04e0a63c.jpg" alt="ORELLA Facebook" loading="lazy">
+      </a>
+      <a href="https://twitter.com/">
+        <img src="https://i.pinimg.com/736x/b5/66/fa/b566fa1473df5b662b54babb764a46f2.jpg" alt="ORELLA Twitter" loading="lazy">
+      </a>
+      <a href="https://www.pinterest.com/">
+        <img src="https://i.pinimg.com/736x/71/72/53/717253e4de6621b80555d907c02a7397.jpg" alt="ORELLA Pinterest" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <p class="footer-bottom">&copy; 2025 ORELLA Nail Studio | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+

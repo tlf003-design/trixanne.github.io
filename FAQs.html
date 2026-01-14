@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- FIX 1: Language attribute -->
+<head>
+  <meta charset="UTF-8">
+
+  <!-- FIX 2: Mobile responsiveness -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FIX 3: SEO-optimized title -->
+  <title>FAQs | ORELLA Nail Studio – Appointments, Services & Hygiene</title>
+
+  <!-- FIX 4: Meta description added -->
+  <meta name="description" content="Find answers to frequently asked questions about ORELLA Nail Studio services, appointments, hygiene standards, payments, and custom nail designs.">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-title">
+    <!-- FIX 5: Improved alt text + size -->
+    <a href="Home.html">
+      <img src="logo.png" alt="ORELLA Nail Studio Logo" width="120" height="120">
+    </a>
+
+    <!-- FIX 6: Single H1 per page -->
+    <h1>Frequently Asked Questions</h1>
+  </div>
+
+  <!-- FIX 7: Accessible navigation -->
+  <nav id="navbar" aria-label="Main navigation">
+    <ul>
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="Product.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="faqs.html" class="active">FAQs</a></li>
+      <li><a href="booking.html">Book</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+
+  <section class="faq-section">
+    <h2>Common Questions About Our Nail Services</h2>
+
+    <!-- FIX 8: Semantic FAQ structure -->
+    <article class="faq-item">
+      <h3>Do you accept walk-ins?</h3>
+      <p>Yes, walk-ins are accepted based on availability, but booking an appointment is highly recommended.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>What payment methods are accepted?</h3>
+      <p>We accept cash, credit/debit cards, and UPI payments for your convenience.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Do you offer gel or acrylic nails?</h3>
+      <p>Yes! We provide both gel and acrylic nails, along with nail extensions and custom designs.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Are your products safe and hygienic?</h3>
+      <p>Absolutely. We use premium products and follow strict hygiene practices with sterilized tools.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Can I customize my nail design?</h3>
+      <p>Yes, our nail artists can create custom nail art based on your preferred style, colors, and ideas.</p>
+    </article>
+
+    <article class="faq-item">
+      <h3>Do you offer spa treatments for hands and feet?</h3>
+      <p>Yes, we offer relaxing and rejuvenating spa treatments for both hands and feet.</p>
+    </article>
+
+    <!-- ASK QUESTION FORM -->
+    <section class="ask-question">
+      <h2>Still Have a Question?</h2>
+
+      <button id="ask-question-btn" class="btn">Ask a Question</button>
+
+      <!-- FIX 9: Accessible form -->
+      <div id="ask-question-form" class="hidden">
+        <form>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="question">Your Question</label>
+          <textarea id="question" rows="4" required></textarea>
+
+          <button type="submit" class="btn">Submit</button>
+          <button type="button" id="close-form" class="btn">Close</button>
+        </form>
+      </div>
+    </section>
+
+  </section>
+
+</main>
+
+<footer>
+  <section class="footer-contact">
+    <h4>Contact Us</h4>
+    <p>Email: info@nailbliss.com</p>
+    <p>Phone: +91 98765 43210</p>
+
+    <!-- FIX 10: Improved alt text + lazy loading -->
+    <div class="social-icons">
+      <a href="https://www.instagram.com/">
+        <img src="https://i.pinimg.com/1200x/00/8c/ea/008cea44dbe3c22991783b2530bb99f4.jpg" alt="ORELLA Instagram" loading="lazy">
+      </a>
+      <a href="https://www.facebook.com/">
+        <img src="https://i.pinimg.com/736x/df/4b/71/df4b719d3f94148fad5c29db04e0a63c.jpg" alt="ORELLA Facebook" loading="lazy">
+      </a>
+      <a href="https://twitter.com/">
+        <img src="https://i.pinimg.com/736x/b5/66/fa/b566fa1473df5b662b54babb764a46f2.jpg" alt="ORELLA Twitter" loading="lazy">
+      </a>
+      <a href="https://www.pinterest.com/">
+        <img src="https://i.pinimg.com/736x/71/72/53/717253e4de6621b80555d907c02a7397.jpg" alt="ORELLA Pinterest" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <p class="footer-bottom">&copy; 2025 ORELLA Nail Studio | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
